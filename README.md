@@ -451,7 +451,7 @@ Employee Attrition Prediction V2 serves as an educational implementation of mach
 
 ## Live Application
 
-Streamlit Cloud deployment is planned.
+[![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen)](https://employee-attrition-lab-v2.streamlit.app/)
 
 ## Disclaimer
 
